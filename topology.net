@@ -1,0 +1,904 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW4 2
+        x = -1513.0
+        y = -442.0
+        z = 1.0
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW3 2
+        x = -1221.0
+        y = -522.0
+        z = 1.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW4 3
+        x = -1513.0
+        y = -252.0
+        z = 1.0
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW3 3
+        f1/1 = SW4 1
+        x = -1221.0
+        y = -340.0
+        z = 1.0
+    [[ETHSW SW4]]
+        1 = access 1 R9 f1/1
+        2 = access 1 R12 f1/0
+        3 = access 1 R11 f1/0
+        x = -1377.5
+        y = -334.0
+        z = 1.0
+        hx = 12.0
+        hy = -7.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R16]]
+        console = 2116
+        aux = 2516
+        cnfg = configs\R16.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW6 3
+        x = -936.556349186
+        y = -78.7451660041
+        z = 1.0
+    [[ROUTER R14]]
+        console = 2114
+        aux = 2514
+        cnfg = configs\R14.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW5 3
+        x = -664.798989873
+        y = 19.2548339959
+        z = 1.0
+    [[ROUTER R15]]
+        console = 2115
+        aux = 2515
+        cnfg = configs\R15.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW6 2
+        x = -930.313708499
+        y = -238.117749006
+        z = 1.0
+        hx = 8.04163056036
+        hy = -27.0
+    [[ROUTER R13]]
+        console = 2113
+        aux = 2513
+        cnfg = configs\R13.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW5 2
+        f1/1 = SW6 1
+        x = -659.727922061
+        y = -157.816233816
+        z = 1.0
+    [[ETHSW SW6]]
+        1 = access 1 R13 f1/1
+        2 = access 1 R15 f1/0
+        3 = access 1 R16 f1/0
+        x = -813.985281374
+        y = -155.816233816
+        z = 1.0
+        hx = 14.0
+        hy = -9.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW15]]
+        1 = access 1 R2 f2/0
+        2 = access 1 R34 f1/0
+        3 = access 1 R33 f1/0
+        x = 206.5
+        y = -414.0
+        z = 1.0
+        hx = 10.5
+        hy = -9.0
+    [[ETHSW SW10]]
+        1 = access 1 R4 f2/0
+        2 = access 1 R23 f1/0
+        3 = access 1 R24 f1/0
+        x = 36.5
+        y = -6.0
+        z = 1.0
+    [[ETHSW SW13]]
+        1 = access 1 R4 f2/1
+        2 = access 1 R30 f1/0
+        3 = access 1 R29 f1/0
+        x = 216.5
+        y = -132.0
+        z = 1.0
+        hx = 8.5
+        hy = -7.0
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/1
+        f1/1 = R3 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = SW10 1
+        f2/1 = SW13 1
+        x = 31.0
+        y = -144.0
+        z = 1.0
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW1 1
+        f1/1 = R3 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R2 f1/0
+        x = -375.30151519
+        y = -420.343145751
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f2/0
+        f1/1 = R4 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = SW15 1
+        x = 25.5857864376
+        y = -422.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/1
+        f1/1 = R4 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = SW5 1
+        f2/1 = SW7 1
+        x = -375.0
+        y = -142.0
+        z = 1.0
+    [[ETHSW SW1]]
+        1 = access 1 R1 f1/0
+        2 = access 1 R5 f1/0
+        3 = access 1 R6 f1/0
+        x = -513.5
+        y = -420.0
+        z = 1.0
+        hx = 14.0
+        hy = -5.0
+    [[ETHSW SW5]]
+        1 = access 1 R3 f2/0
+        2 = access 1 R13 f1/0
+        3 = access 1 R14 f1/0
+        x = -547.298989873
+        y = -82.7451660041
+        z = 1.0
+        hx = 12.0
+        hy = -3.0
+    [[ETHSW SW7]]
+        1 = access 1 R3 f2/1
+        2 = access 1 R17 f1/0
+        3 = access 1 R18 f1/0
+        x = -383.5
+        y = 8.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW1 2
+        f1/1 = SW2 1
+        x = -643.0
+        y = -528.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW1 3
+        x = -647.0
+        y = -334.0
+        z = 1.0
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW2 2
+        x = -911.0
+        y = -612.0
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW2 3
+        f1/1 = SW3 1
+        x = -915.0
+        y = -446.0
+        z = 1.0
+    [[ETHSW SW3]]
+        1 = access 1 R8 f1/1
+        2 = access 1 R10 f1/0
+        3 = access 1 R9 f1/0
+        x = -1069.5
+        y = -446.0
+        z = 1.0
+        hx = 12.0
+        hy = -7.0
+    [[ETHSW SW2]]
+        1 = access 1 R5 f1/1
+        2 = access 1 R7 f1/0
+        3 = access 1 R8 f1/0
+        x = -791.5
+        y = -520.0
+        z = 1.0
+        hx = 12.0
+        hy = -7.0
+[127.0.0.1:7206]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10601
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW12]]
+        1 = access 1 R25 f1/1
+        2 = access 1 R27 f1/0
+        3 = access 1 R28 f1/0
+        x = -159.5
+        y = 444.0
+        z = 1.0
+    [[ROUTER R27]]
+        console = 2127
+        aux = 2527
+        cnfg = configs\R27.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW12 2
+        x = -285.0
+        y = 526.0
+        z = 1.0
+    [[ROUTER R25]]
+        console = 2125
+        aux = 2525
+        cnfg = configs\R25.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW11 2
+        f1/1 = SW12 1
+        x = -153.0
+        y = 306.0
+        z = 1.0
+    [[ROUTER R28]]
+        console = 2128
+        aux = 2528
+        cnfg = configs\R28.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW12 3
+        x = -37.0
+        y = 526.0
+        z = 1.0
+    [[ROUTER R26]]
+        console = 2126
+        aux = 2526
+        cnfg = configs\R26.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW11 3
+        x = 63.0
+        y = 306.0
+        z = 1.0
+[127.0.0.1:7207]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10701
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW14]]
+        1 = access 1 R29 f1/1
+        2 = access 1 R31 f1/0
+        3 = access 1 R32 f1/0
+        x = 526.5
+        y = -20.0
+        z = 1.0
+        hx = 4.5
+        hy = -7.0
+    [[ROUTER R30]]
+        console = 2130
+        aux = 2530
+        cnfg = configs\R30.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW13 2
+        x = 349.0
+        y = -210.0
+        z = 1.0
+    [[ROUTER R31]]
+        console = 2131
+        aux = 2531
+        cnfg = configs\R31.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW14 2
+        x = 713.0
+        y = -100.0
+        z = 1.0
+    [[ROUTER R32]]
+        console = 2132
+        aux = 2532
+        cnfg = configs\R32.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW14 3
+        x = 715.0
+        y = 58.0
+        z = 1.0
+    [[ROUTER R29]]
+        console = 2129
+        aux = 2529
+        cnfg = configs\R29.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW13 3
+        f1/1 = SW14 1
+        x = 355.0
+        y = -24.0
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R17]]
+        console = 2117
+        aux = 2517
+        cnfg = configs\R17.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW7 2
+        f1/1 = SW8 1
+        x = -513.0
+        y = 88.0
+        z = 1.0
+    [[ROUTER R18]]
+        console = 2118
+        aux = 2518
+        cnfg = configs\R18.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW7 3
+        x = -263.343145751
+        y = 92.2426406871
+        z = 1.0
+    [[ROUTER R19]]
+        console = 2119
+        aux = 2519
+        cnfg = configs\R19.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW8 2
+        f1/1 = SW9 1
+        x = -655.0
+        y = 308.0
+        z = 1.0
+    [[ROUTER R20]]
+        console = 2120
+        aux = 2520
+        cnfg = configs\R20.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW8 3
+        x = -395.0
+        y = 304.0
+        z = 1.0
+    [[ETHSW SW9]]
+        1 = access 1 R19 f1/1
+        2 = access 1 R21 f1/0
+        3 = access 1 R22 f1/0
+        x = -657.5
+        y = 444.0
+        z = 1.0
+    [[ETHSW SW8]]
+        1 = access 1 R17 f1/1
+        2 = access 1 R19 f1/0
+        3 = access 1 R20 f1/0
+        x = -523.5
+        y = 214.0
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW11]]
+        1 = access 1 R23 f1/1
+        2 = access 1 R25 f1/0
+        3 = access 1 R26 f1/0
+        x = -55.5
+        y = 224.0
+        z = 1.0
+    [[ROUTER R23]]
+        console = 2123
+        aux = 2523
+        cnfg = configs\R23.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW10 2
+        f1/1 = SW11 1
+        x = -53.0
+        y = 86.0
+        z = 1.0
+    [[ROUTER R24]]
+        console = 2124
+        aux = 2524
+        cnfg = configs\R24.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW10 3
+        x = 177.0
+        y = 75.5
+        z = 1.0
+    [[ROUTER R22]]
+        console = 2122
+        aux = 2522
+        cnfg = configs\R22.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW9 3
+        x = -531.0
+        y = 528.0
+        z = 1.0
+    [[ROUTER R21]]
+        console = 2121
+        aux = 2521
+        cnfg = configs\R21.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW9 2
+        x = -795.0
+        y = 534.0
+        z = 1.0
+[127.0.0.1:7208]
+    workingdir = C:\Users\Ahmad\AppData\Local\Temp
+    udp = 10801
+    [[7200]]
+        image = C:\Users\Ahmad\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6071e8b8
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW16]]
+        1 = access 1 R34 f1/1
+        2 = access 1 R35 f1/0
+        3 = access 1 R36 f1/0
+        x = 448.75988463
+        y = -522.343145751
+        z = 1.0
+        hx = 4.5
+        hy = -5.0
+    [[ROUTER R34]]
+        console = 2134
+        aux = 2534
+        cnfg = configs\R34.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW15 2
+        f1/1 = SW16 1
+        x = 304.230447378
+        y = -529.414213562
+        z = 1.0
+    [[ROUTER R35]]
+        console = 2135
+        aux = 2535
+        cnfg = configs\R35.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW16 2
+        x = 649.25988463
+        y = -626.343145751
+        z = 1.0
+        hx = 10.0
+        hy = -29.0
+    [[ROUTER R36]]
+        console = 2136
+        aux = 2536
+        cnfg = configs\R36.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW16 3
+        x = 651.25988463
+        y = -448.343145751
+        z = 1.0
+    [[ROUTER R33]]
+        console = 2133
+        aux = 2533
+        cnfg = configs\R33.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW15 3
+        x = 308.230447378
+        y = -341.414213562
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 0.606746870223
+    m22 = 0.606746870223
+    width = 4000
+    height = 2000
+    [[NOTE 1]]
+        text = "162.1.0.0/16\n162.2.0.0/16"
+        x = 148.0
+        y = 125.5
+    [[NOTE 2]]
+        text = "E-124"
+        x = -582.0
+        y = 203.5
+        color = "#5500ff"
+    [[NOTE 3]]
+        text = "192.168.1.0/24\n192.168.2.0/24\n192.168.3.0/24"
+        x = 718.25988463
+        y = -648.843145751
+    [[NOTE 4]]
+        text = "10.17.0.0/16"
+        x = 288.519156515
+        y = -416.052777849
+    [[NOTE 5]]
+        text = "E-121\nE-123"
+        x = -1733.82582747
+        y = -451.894011027
+        color = "#00aa00"
+    [[NOTE 6]]
+        text = "RIP\nE-121/E-132"
+        x = 270.114790413
+        y = 124.710244843
+        color = "#00aa00"
+    [[NOTE 7]]
+        text = "E-121\nE-126"
+        x = 929.138310479
+        y = -113.279653889
+        color = "#00aa00"
+    [[NOTE 8]]
+        text = "10.6.0.0/16"
+        x = -907.480843485
+        y = -521.466991411
+    [[NOTE 9]]
+        text = "DR"
+        x = 367.757359313
+        y = -192.905591591
+        color = "#ffff00"
+    [[NOTE 10]]
+        text = "192.168.22.0/24\n192.168.33.0/24"
+        x = -344.0
+        y = 578.792893219
+    [[NOTE 11]]
+        text = "197.189.11.0/24\n197.190.22.0/24"
+        x = -1678.0
+        y = -250.5
+    [[NOTE 12]]
+        text = "E-121\nE-123"
+        x = -192.333044483
+        y = 579.275828745
+        color = "#00aa00"
+    [[NOTE 13]]
+        text = "OSPF\nRIP"
+        x = 103.237590053
+        y = 576.246391493
+        color = "#00aa00"
+    [[NOTE 14]]
+        text = "E-125"
+        x = -792.485281374
+        y = -194.316233816
+        color = "#5500ff"
+    [[NOTE 15]]
+        text = "10.13.0.0/16"
+        x = -684.30927061
+        y = 495.947222151
+    [[NOTE 16]]
+        text = "A-121"
+        x = 194.0
+        y = -454.5
+        color = "#5500ff"
+    [[NOTE 17]]
+        text = "91.0.0.0/8\n92.0.0.0/8"
+        x = -1338.0
+        y = -530.5
+    [[NOTE 18]]
+        text = "E-132"
+        x = -85.0
+        y = 438.5
+        color = "#5500ff"
+    [[NOTE 19]]
+        text = "A-125"
+        x = -531.798989873
+        y = -117.245166004
+        color = "#5500ff"
+    [[NOTE 20]]
+        text = "192.168.168.0/24\n192.168.169.0/24"
+        x = -1111.55634919
+        y = -81.2451660041
+    [[NOTE 21]]
+        text = "RIP"
+        x = 532.0
+        y = 11.5
+        color = "#5500ff"
+    [[NOTE 22]]
+        text = "204.155.111.0/24\n204.156.112.0/24"
+        x = -831.556349186
+        y = 12.7548339959
+    [[NOTE 23]]
+        text = "162.170.0.0/16\n162.171.0.0/16"
+        x = 718.25988463
+        y = -450.843145751
+    [[NOTE 24]]
+        text = "189.111.0.0/16\n189.112.0.0/16"
+        x = 784.0
+        y = -112.5
+    [[NOTE 25]]
+        text = "181.167.0.0/16\n181.168.0.0/16"
+        x = -1672.0
+        y = -450.5
+    [[NOTE 26]]
+        text = "194.156.0.0/24\n194.157.0.0/24"
+        x = -574.170706323
+        y = 571.691521604
+    [[NOTE 27]]
+        text = "10.2.0.0/16"
+        x = 64.0
+        y = -288.5
+    [[NOTE 28]]
+        text = "MD5 = Tbx3@3"
+        x = -84.5189027079
+        y = 454.76320216
+        color = "#5500ff"
+    [[NOTE 29]]
+        text = "10.14.0.0/16"
+        x = 27.8561359476
+        y = 45.2818155941
+    [[NOTE 30]]
+        text = "OSPF\nRIP"
+        x = -1736.65425459
+        y = -249.862481734
+        color = "#00aa00"
+    [[NOTE 31]]
+        text = "190.145.0.0/16\n190.146.0.0/16"
+        x = 786.0
+        y = 49.5
+    [[NOTE 32]]
+        text = "10.10.0.0/16"
+        x = -677.293330555
+        y = -81.0942113712
+    [[NOTE 33]]
+        text = "E-142"
+        x = -710.5
+        y = 438.0
+        color = "#5500ff"
+    [[NOTE 34]]
+        text = "OSPF\nOSPF"
+        x = 936.209378291
+        y = 48.1417023478
+        color = "#00aa00"
+    [[NOTE 35]]
+        text = "A-126"
+        x = -500.0
+        y = -464.5
+        color = "#5500ff"
+    [[NOTE 36]]
+        text = "10.19.0.0/16"
+        x = 291.338863149
+        y = -117.460242813
+    [[NOTE 37]]
+        text = "10.15.0.0/16"
+        x = -73.9784574951
+        y = 272.285595922
+    [[NOTE 38]]
+        text = "199.145.11.0/24\n199.145.12.0/24"
+        x = -845.557574675
+        y = 579.348375853
+    [[NOTE 39]]
+        text = "10.8.0.0/16"
+        x = -1494.30927061
+        y = -334.052777849
+    [[NOTE 40]]
+        text = "PT = Tbx2@2"
+        x = 504.0
+        y = -58.5
+        color = "#5500ff"
+    [[NOTE 41]]
+        text = "RIP\nE-130"
+        x = -902.268252795
+        y = 579.677848998
+        color = "#00aa00"
+    [[NOTE 42]]
+        text = "188.190.0.0/16\n188.191.0.0/16"
+        x = 36.0
+        y = 357.5
+    [[NOTE 43]]
+        text = "10.9.0.0/16"
+        x = -925.294551984
+        y = -158.869011665
+    [[NOTE 44]]
+        text = "E-124\nOSPF"
+        x = -1170.96882964
+        y = -81.7720779391
+        color = "#00aa00"
+    [[NOTE 45]]
+        text = "10.12.0.0/16"
+        x = -550.30927061
+        y = 267.947222151
+    [[NOTE 46]]
+        text = "A-123"
+        x = 116.0
+        y = -8.5
+        color = "#5500ff"
+    [[NOTE 47]]
+        text = "E-162"
+        x = -1055.0
+        y = -479.5
+        color = "#5500ff"
+    [[NOTE 48]]
+        text = "E-130\nOSPF"
+        x = -1121.47135496
+        y = -625.440258945
+        color = "#00aa00"
+    [[NOTE 49]]
+        text = "E-126"
+        x = -776.0
+        y = -560.5
+        color = "#5500ff"
+    [[NOTE 50]]
+        text = "10.11.0.0/16"
+        x = -424.30927061
+        y = 67.9472221514
+    [[NOTE 51]]
+        text = "RIP \nOSPF"
+        x = 864.08448661
+        y = -450.063491862
+        color = "#00aa00"
+    [[NOTE 52]]
+        text = "OSPF\nRIP\nE-130/E-125/E-142/E-132"
+        x = 862.670273048
+        y = -649.668614283
+        color = "#00aa00"
+    [[NOTE 53]]
+        text = "145.146.0.0/16\n145.147.0.0/16"
+        x = -42.0
+        y = 577.5
+    [[NOTE 54]]
+        text = "E-142\nE-125"
+        x = 182.433549546
+        y = 358.256492761
+        color = "#00aa00"
+    [[NOTE 55]]
+        text = "OSPF\nOSPF"
+        x = -630.739248818
+        y = 570.991557497
+        color = "#00aa00"
+    [[NOTE 56]]
+        text = "OSPF\nE-121"
+        x = -1401.48564031
+        y = -530.888960393
+        color = "#00aa00"
+    [[NOTE 57]]
+        text = "MD5 = Tbx4@4"
+        x = -1076.51890271
+        y = -499.23679784
+        color = "#5500ff"
+    [[NOTE 58]]
+        text = "A-124"
+        x = -306.0
+        y = 1.5
+        color = "#5500ff"
+    [[NOTE 59]]
+        text = "Area-0"
+        x = -179.0
+        y = -288.5
+        font = "MS Shell Dlg 2,16,-1,5,75,0,0,0,0,0"
+        color = "#ff0000"
+    [[NOTE 60]]
+        text = "10.20.0.0/16"
+        x = 604.683168734
+        y = -19.0489975205
+    [[NOTE 61]]
+        text = "E-121"
+        x = 458.25988463
+        y = -482.843145751
+        color = "#5500ff"
+    [[NOTE 62]]
+        text = "10.1.0.0/16"
+        x = -222.0
+        y = -432.5
+    [[NOTE 63]]
+        text = "E-123"
+        x = 22.0
+        y = 221.5
+        color = "#5500ff"
+    [[NOTE 64]]
+        text = "MD5 = Tbx1@1"
+        x = 406.25988463
+        y = -564.843145751
+        color = "#5500ff"
+    [[NOTE 65]]
+        text = "10.3.0.0/16"
+        x = -199.043722601
+        y = -120.409596204
+    [[NOTE 66]]
+        text = "A-122"
+        x = 223.0
+        y = -166.0
+        color = "#5500ff"
+    [[NOTE 67]]
+        text = "10.4.0.0/16"
+        x = -454.30927061
+        y = -274.052777849
+    [[NOTE 68]]
+        text = "150.150.0.0/16\n150.151.0.0/16"
+        x = -1064.0
+        y = -624.5
+    [[NOTE 69]]
+        text = "E-130"
+        x = -1364.0
+        y = -372.5
+        color = "#5500ff"
+    [[NOTE 70]]
+        text = "10.16.0.0/16"
+        x = -188.30927061
+        y = 488.451002479
+    [[NOTE 71]]
+        text = "10.7.0.0/16"
+        x = -1188.30927061
+        y = -442.052777849
+    [[NOTE 72]]
+        text = "E-162\nE-126"
+        x = -893.78297142
+        y = 12.7792206135
+        color = "#00aa00"
+    [[NOTE 73]]
+        text = "BDR"
+        x = 363.050252532
+        y = -8.2588386093
+        color = "#ffff00"
+    [[NOTE 74]]
+        text = "10.5.0.0/16"
+        x = -632.30927061
+        y = -424.052777849
+    [[NOTE 75]]
+        text = "10.18.0.0/16"
+        x = 531.95061402
+        y = -520.3959236
